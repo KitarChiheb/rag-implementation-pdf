@@ -1,0 +1,23 @@
+# ============================================================
+# RAG Implementation - Python Dependencies
+# ============================================================
+# Install with: pip install -r requirements.txt
+# ============================================================
+
+# Core RAG dependencies
+sentence-transformers==2.7.0  # Embedding generation (converts text → vectors)
+faiss-cpu==1.8.0              # Vector similarity search (Facebook AI Similarity Search)
+pdfplumber==0.11.0            # PDF text extraction (handles complex layouts)
+
+# OpenRouter API (OpenAI-compatible client)
+# We use the OpenAI client library but point it to OpenRouter's servers.
+# This gives us access to free models like Llama 3.1 8B.
+openai==1.51.0                # Client library for OpenRouter API
+httpx==0.27.2                 # Pinned for openai client compatibility (avoids proxies kwarg error)
+
+# Utilities
+python-dotenv==1.0.0          # Environment variable management (.env files)
+numpy==1.26.4                 # Numerical operations (FAISS uses numpy arrays)
+
+# PDF generation (for creating the sample document)
+fpdf2==2.8.1                  # Lightweight PDF creation library
